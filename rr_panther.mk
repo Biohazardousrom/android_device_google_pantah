@@ -7,6 +7,10 @@
 # Inherit some common stuff
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
+# scudo
+# Opt in to scudo
+PRODUCT_USE_SCUDO := true
+
 # inherit some rr stuff
 RR_MAINTAINER := Duhjoker
 WITH_GMS := true
